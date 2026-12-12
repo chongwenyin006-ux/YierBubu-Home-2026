@@ -1,4 +1,4 @@
-# 一二布布之家 · V0.8.2
+# 一二布布之家 · V0.9
 
 [Open in StackBlitz](https://stackblitz.com/github/chongwenyin006-ux/YierBubu-Home-2026)
 
@@ -11,3 +11,5 @@ V0.8 adds snack pantry inventory, game room and home cinema. The game room opens
 V0.8.1: redraws the living room as a detailed SVG environment with patterned wall and rug, furniture, garden view, shadows, gradients and decorative details. Furniture is directly clickable through hotspots, with optional interaction hints. TV can be switched on/off. Other rooms retain their existing illustrations; global styling is polished. Browser runtime not verified.
 
 V0.8.2 adds custom illustrated navigation/action icons, compact chat and action dock, enhanced living-room decoration, animated window weather, TV glow, pet walking and heart feedback, and approximate sitting/watching positions using the original stickers. This is still vector artwork, not a full hand-painted asset pack; other rooms retain earlier backgrounds. Source-level integration checks only; browser runtime not verified.
+
+V0.9: 25-space floor plan with three zones, adjacent-room navigation and specific fixture layouts for every space. The garage has three dedicated car bays. Original GIFs are supported through public/vehicles/lexus-is.gif, lexus-lc.gif and myvi.gif, or local IndexedDB import in the garage. Binary GIFs are not yet committed; the app uses vector fallback until imported. The GIFs retain their original background. Runtime not verified.
