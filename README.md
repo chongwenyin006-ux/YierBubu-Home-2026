@@ -1,7 +1,7 @@
-# 一二布布之家 · V0.6
+# 一二布布之家 · V0.7
 
 [Open in StackBlitz](https://stackblitz.com/github/chongwenyin006-ux/YierBubu-Home-2026)
 
-25 rooms; default living room and direct navigation. V0.5 added custom living, kitchen and bedroom scenes. V0.6 adds garage, workshop and wash bay, four illustrated vehicles, local color selection, garage door, animated travel between locations, simulated wear and cleaning/repair, and local persistence. Two pets in travel animation are local sticker previews. Other rooms retain previous art. No cross-device synchronization; not pixel-identical to concept art.
+25 rooms, default living room and direct navigation. V0.7 adds custom vector models and CSS animation for white Lexus IS 300/500, black Lexus LC 500 and white Myvi with plate W8331M. These use fixed colors, per-vehicle condition, and the existing travel/repair/wash controls. They are new vector adaptations, not the previously generated GIF files. Separate Shawn and Elyn studies include personalized backgrounds and a local 5/15/25/45-minute focus timer. Leaving the study resets its timer. The companion is local only; no cross-device synchronization.
 
 Run npm install and npm run dev, or npm run build.
