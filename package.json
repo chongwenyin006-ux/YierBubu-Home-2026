@@ -1,12 +1,13 @@
 {
   "name": "yierbubu-home",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "vite --host 0.0.0.0"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -14,5 +15,8 @@
   },
   "devDependencies": {
     "vite": "^6.4.0"
+  },
+  "stackblitz": {
+    "startCommand": "npm run dev"
   }
 }
