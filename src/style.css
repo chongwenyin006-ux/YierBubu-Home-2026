@@ -24,3 +24,18 @@
 @media(max-width:1000px){.single-header{padding:9px 15px}.room-tabs{order:3;width:100%}.single-home .shell{padding:0 10px}.single-dock{margin:10px}.single-home .stage{height:55vh;min-height:380px}.single-home .fixture{width:22%}.couple-info{padding-right:10px}}
 @media(max-width:600px){.single-header .brand img{width:36px;height:36px}.single-header .brand b{font-size:18px}.single-header{gap:7px}.room-tabs button{min-width:52px;padding:5px 7px;font-size:11px}.room-tabs button span{font-size:19px}.single-home .shell{padding:0 6px;margin-top:7px}.single-home .content{padding:8px}.single-home .room-head{flex-wrap:wrap}.single-home .modes button{padding:5px 6px;font-size:11px}.single-home .stage{height:380px;min-height:0}.single-home .fixture{width:25%}.single-home .pet img{width:84px;height:84px}.single-dock{flex-direction:column;align-items:stretch;padding:8px;gap:7px}.couple-info{border:0;justify-content:center}.single-dock .dock button{min-width:65px}.single-home .interaction input{width:145px}.single-home .wall-frame{padding:8px 9px;font-size:20px}}
 @media(prefers-reduced-motion:reduce){.single-home .pet img{animation:none!important}}
+
+/* V0.5 bespoke scene art */
+.detail-stage .detailed-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;display:block}
+.single-home .stage.detail-stage{background:#f5d5b5;aspect-ratio:1200/630;height:auto;min-height:390px;max-height:740px}
+.single-home .detail-stage .detail-fixture{max-width:none;min-width:0;display:block;filter:drop-shadow(0 5px 3px #865b4530);padding:0}
+.detail-fixture svg{width:100%;height:100%;overflow:visible}
+.detail-fixture span{position:absolute;bottom:0;left:50%;transform:translateX(-50%);font-size:12px;opacity:0!important;transition:opacity .18s;pointer-events:none}
+.detail-fixture:hover span,.detail-fixture.focused span,.detail-fixture:focus-visible span{opacity:1!important}
+.detail-stage .pet img{width:clamp(65px,9vw,130px);height:clamp(65px,9vw,130px)}
+.detail-stage .pet.mine{z-index:4}.detail-stage .room-label{z-index:5;opacity:.8}
+.detail-stage.night:after{background:#35283e3b;z-index:5}
+.single-home .detail-living .rain-layer,.single-home .detail-living .snow-layer{inset:10% 32% 53% 32%}
+.single-home .detail-kitchen .rain-layer,.single-home .detail-kitchen .snow-layer{inset:11% 37% 68% 33%}
+.single-home .detail-bedroom .rain-layer,.single-home .detail-bedroom .snow-layer{inset:11% 16% 55% 58%}
+@media(max-width:600px){.single-home .stage.detail-stage{aspect-ratio:1.4;min-height:315px}.detail-stage .pet img{width:65px;height:65px}.detail-fixture span{font-size:10px}}
