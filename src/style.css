@@ -39,3 +39,19 @@
 .single-home .detail-kitchen .rain-layer,.single-home .detail-kitchen .snow-layer{inset:11% 37% 68% 33%}
 .single-home .detail-bedroom .rain-layer,.single-home .detail-bedroom .snow-layer{inset:11% 16% 55% 58%}
 @media(max-width:600px){.single-home .stage.detail-stage{aspect-ratio:1.4;min-height:315px}.detail-stage .pet img{width:65px;height:65px}.detail-fixture span{font-size:10px}}
+
+/* V0.6 vehicle bay */
+.vehicle-panel{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:12px;margin-top:12px;background:#fff3e9;border:1px solid #ebd2c0;border-radius:16px}
+.vehicle-title{min-width:100px}.vehicle-title b{display:block;font-size:15px}.vehicle-title small{margin-top:4px}
+.vehicle-choices{display:flex;gap:5px;flex-wrap:wrap}.vehicle-choices button{font-size:12px;width:76px;padding:5px 3px;background:#fffaf3}.vehicle-choices svg{display:block;width:100%;height:43px}
+.vehicle-status{display:grid;gap:6px;min-width:95px;flex:1;max-width:170px}.vehicle-status label{font-size:11px;font-weight:bold;display:block}.vehicle-status progress{display:block;width:100%;height:8px;accent-color:#d99491;margin-top:2px}
+.vehicle-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px}.vehicle-panel .vehicle-actions{margin:0;flex:1}.vehicle-actions button{font-size:12px;background:#fffaf3;padding:8px 10px}.vehicle-actions button:disabled,.vehicle-choices button:disabled{opacity:.55;cursor:not-allowed}.vehicle-colors{display:flex;gap:5px;align-items:center}.vehicle-colors button{width:24px;height:24px;border-radius:50%;border:2px solid white;padding:0;box-shadow:0 0 0 1px #b9917c}.vehicle-colors button[aria-pressed=true]{box-shadow:0 0 0 2px #a26059}
+.trip-overlay{position:absolute;inset:0;z-index:12;overflow:hidden;background:linear-gradient(#bfe0ed 0 52%,#a7c78a 52% 72%,#9f9895 72%);pointer-events:auto}
+.trip-overlay:before{content:'';position:absolute;inset:30% -25% 23%;background:radial-gradient(ellipse at 50% 100%,#89ae75 0 42%,transparent 43%) 0 0/180px 100%;animation:trip-land 2s linear infinite}
+.trip-road{position:absolute;inset:79% 0 0;border-top:5px solid #f9e3a5;background:repeating-linear-gradient(90deg,transparent 0 68px,#fff3c9 68px 140px,transparent 140px 180px) 0 50%/auto 5px no-repeat;animation:trip-land .8s linear infinite}
+.trip-caption{position:absolute;top:10%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:18px;font-weight:800;color:#91584e;background:#fffaf1;border:2px solid #e5b0a4;border-radius:24px;padding:9px 17px}
+.trip-vehicle{position:absolute;width:32%;max-width:360px;min-width:150px;left:50%;top:75%;transform:translate(-50%,-70%);animation:trip-drive 2.1s ease-in-out both}.trip-vehicle>svg{display:block;width:100%;position:relative;z-index:2}.trip-pets{position:absolute;left:24%;right:15%;bottom:48%;display:flex;z-index:1;justify-content:center}.trip-pets img{width:52%;object-fit:contain;margin-left:-7%;height:clamp(45px,9vw,110px)}.trip-car .trip-pets{bottom:59%;z-index:3;clip-path:inset(0 0 20% 0)}.trip-scooter .trip-pets,.trip-bike .trip-pets,.trip-electric .trip-pets{bottom:46%;z-index:3}
+@keyframes trip-drive{0%{left:7%;transform:translate(-50%,-70%) rotate(-2deg)}50%{left:50%;transform:translate(-50%,-73%) rotate(1deg)}100%{left:110%;transform:translate(-50%,-70%) rotate(-2deg)}}@keyframes trip-land{to{background-position:-180px 0}}
+.single-home .detail-garage .rain-layer,.single-home .detail-garage .snow-layer{inset:10% 20% 40% 15%}
+@media(max-width:600px){.vehicle-panel{gap:8px;padding:8px}.vehicle-choices button{width:61px}.vehicle-choices svg{height:33px}.vehicle-status{max-width:none}.vehicle-panel .vehicle-actions{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.trip-vehicle,.trip-overlay:before,.trip-road{animation:none}}
