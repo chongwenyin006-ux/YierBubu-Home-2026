@@ -1,4 +1,4 @@
-# 一二布布之家 · V0.8
+# 一二布布之家 · V0.8.1
 
 [Open in StackBlitz](https://stackblitz.com/github/chongwenyin006-ux/YierBubu-Home-2026)
 
@@ -7,3 +7,5 @@
 Run npm install and npm run dev, or npm run build.
 
 V0.8 adds snack pantry inventory, game room and home cinema. The game room opens the existing external Snack Sneak game and includes distinct local practice modes for eight-target snack search (20/50/100 tiles) and pillow clicking. These are not replacements for the earlier standalone multiplayer games. Cinema displays simulated scenes, not actual films. Snack inventory is local. No cross-device synchronization.
+
+V0.8.1: redraws the living room as a detailed SVG environment with patterned wall and rug, furniture, garden view, shadows, gradients and decorative details. Furniture is directly clickable through hotspots, with optional interaction hints. TV can be switched on/off. Other rooms retain their existing illustrations; global styling is polished. Browser runtime not verified.
