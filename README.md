@@ -1,6 +1,7 @@
-# 一二布布之家 · V0.4
+# 一二布布之家 · V0.5
+
 [Open in StackBlitz](https://stackblitz.com/github/chongwenyin006-ux/YierBubu-Home-2026)
 
-Single-room home: opens in the living room, with direct room tabs, a More menu for all 25 rooms, a large illustrated interactive scene, and a compact activity dock. Original sticker sprites remain included. The room art is simplified vector artwork, not a pixel-identical recreation of the concept sheet. Interaction and diary are local; no online synchronization. 
+25 rooms; default living room and direct navigation. V0.5 adds custom layered vector interiors and furniture layouts for living room, kitchen and bedroom. Click furniture to move and interact; active television, stove, faucet and bedside lamp show visual feedback. Other rooms retain previous prototype art. Original sticker sprites remain included. No cross-device synchronization; artwork is not pixel-identical to the concept sheet.
 
 Run npm install and npm run dev, or npm run build.
