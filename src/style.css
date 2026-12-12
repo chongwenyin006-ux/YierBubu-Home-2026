@@ -55,3 +55,12 @@
 .single-home .detail-garage .rain-layer,.single-home .detail-garage .snow-layer{inset:10% 20% 40% 15%}
 @media(max-width:600px){.vehicle-panel{gap:8px;padding:8px}.vehicle-choices button{width:61px}.vehicle-choices svg{height:33px}.vehicle-status{max-width:none}.vehicle-panel .vehicle-actions{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.trip-vehicle,.trip-overlay:before,.trip-road{animation:none}}
+
+/* V0.7 custom cars and study */
+.vehicle-choices button{width:100px;font-size:10px;line-height:1.25;min-height:65px}.vehicle-choices button svg{height:48px}.vehicle-colors[hidden]{display:none!important}
+.custom-car.car-active .car-body{transform-origin:50% 85%;animation:car-bob .9s ease-in-out infinite}.custom-car .car-sparkle{animation:car-twinkle .9s ease-in-out infinite}
+@keyframes car-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) rotate(-.7deg)}}@keyframes car-twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+.study-switch{display:flex;gap:6px;margin-top:10px}.study-switch button{font-size:13px}
+.study-panel{display:flex;align-items:center;gap:15px;flex-wrap:wrap;background:#fff2e9;border:1px solid #efd2c3;border-radius:15px;padding:14px;margin-top:9px}.study-panel b{display:block;font-size:15px}.study-panel small{margin-top:3px}.study-presets{display:flex;gap:5px;flex-wrap:wrap}.study-presets button{font-size:12px}.study-presets button:disabled{opacity:.5;cursor:not-allowed}.focus-clock{font-size:30px;font-variant-numeric:tabular-nums;color:#a15e57;letter-spacing:1px;margin-left:auto}.study-panel [role=status]{font-size:13px;color:#8a6653}
+@media(max-width:600px){.vehicle-choices button{width:81px}.vehicle-choices button svg{height:39px}.study-panel{gap:9px}.focus-clock{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.custom-car.car-active .car-body,.custom-car .car-sparkle{animation:none}}
