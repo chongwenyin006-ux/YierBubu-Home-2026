@@ -2,7 +2,7 @@ import React from 'react';
 import {CustomCar,customCars,isCustomCar} from './CustomCars.jsx';
 export const vehicles=[...customCars,['car','汽车','🚗'],['scooter','摩托车','🛵'],['bike','自行车','🚲'],['electric','电动车','🛴']];
 export const vehicleLayouts={
- garage:[['car',48,61,45,45,49,86],['scooter',79,61,21,36,76,84],['bike',19,61,22,36,22,84]],
+ garage:[['car',20,60,30,40,20,86,'lexus-is'],['car',50,60,30,40,50,86,'lexus-lc'],['car',80,60,30,40,80,86,'myvi']],
  workshop:[['tools',25,34,31,44,25,79],['bench',29,66,30,36,29,86],['car',68,60,43,45,67,86],['cabinet',91,40,16,45,85,80]],
  wash:[['car',51,59,45,43,50,85],['hose',14,57,20,37,20,80],['bench',87,59,22,29,83,80]]
 };
