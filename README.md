@@ -1,10 +1,13 @@
-# YierBubu Home 2026 — V0.2
+# 一二布布之家 · V0.3
 
-24-room villa interactive web prototype, based on the approved B+D visual concept. Original character sticker data reused from the user's Snack Sneak repository.
+[在 StackBlitz 打开](https://stackblitz.com/github/chongwenyin006-ux/YierBubu-Home-2026)
 
-- 9 first-floor rooms, 9 second-floor spaces, 6 outdoor zones
-- clickable furniture, local pet movement and interactions, room map, day/night/rain, local diary
-- scene art is vector prototype art, not the full detailed concept illustration; some furniture uses emoji placeholders
-- the second pet is local preview only. No online sync or native desktop floating yet.
+25-room illustrated villa prototype, with 12 first-floor spaces, 8 second-floor spaces, and 5 outdoor zones. Click a room to enter; click furniture or the ground to interact; click 返回首页 to return to the gallery.
 
-Run npm install and npm run dev, or visit the GitHub Pages deployment.
+- Pink cream floor-by-floor gallery, quick navigation, real clock, day/night/rain/snow scene controls.
+- Shawn/Elyn selection, original character stickers, local movement, interactions and diary.
+- Settings supports importing the supplied concept sheet as cropped thumbnails. The default is original vector prototype art, not the full reference illustration. Images and preferences remain in the browser.
+- Vehicle selector saves local preference only. No remote multiplayer or furniture customization yet.
+
+## Development
+Run `npm install` and `npm run dev`. Build with `npm run build`. No Render service needed.
