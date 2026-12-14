@@ -136,3 +136,17 @@
 .motor-board-row .engine-switch{background:#f0c6b7;border:1px solid #cf9c8e;color:#794a40;font-weight:800;padding:9px 13px;border-radius:12px}.motor-board-row .engine-switch.engine-on{background:#dce7cb;border-color:#a8bc91;color:#536740}.motor-board-row .engine-switch:disabled{opacity:.55;cursor:not-allowed}.car-loading{display:block;width:100%;height:100%;min-height:24px}.motor-nav-buttons button:disabled,.garage-command-row button:disabled{cursor:not-allowed;opacity:.5}.motor-board-row{flex-wrap:wrap}
 
 .garage-asset-loading{position:absolute;inset:0;z-index:15;display:grid;place-items:center;background:#fff0e4;color:#98695d;font-size:15px;font-weight:700}
+
+/* V1.0: expanded home stage and optional immersive view. Preserve art aspect ratio. */
+.single-home.layout-v10 .shell{max-width:1920px;width:100%;padding-inline:clamp(8px,1.2vw,24px);margin-top:8px}
+.single-home.layout-v10 .content{padding:clamp(6px,1vw,16px);border-radius:18px}
+.single-home.layout-v10 .stage.detail-stage,.single-home.layout-v10 .stage.deluxe-stage{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:16/9;border-width:3px;border-radius:14px}
+.single-home.layout-v10 .room-head{margin-top:8px;margin-bottom:8px}
+.single-home.layout-v10 .villa-living-art{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;z-index:-1}
+.single-home.layout-v10 .detail-living .pet img{width:clamp(46px,6vw,104px);height:clamp(46px,6vw,104px)}
+.room-zoom-toggle{position:absolute;top:12px;right:12px;z-index:25;background:#fffaf2ed!important;color:#80614f!important;border:1px solid #d9c3ac!important;box-shadow:0 2px 8px #563c2526;font-size:12px;padding:7px 10px;border-radius:10px;cursor:pointer}
+.single-home.layout-v10 .stage .hint-toggle{right:auto;left:12px}
+.single-home.layout-v10 .stage.room-zoom{position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:1000;width:min(calc(100vw - 12px),calc((100dvh - 12px)*1.7777778));height:auto;aspect-ratio:16/9;min-height:0;max-height:none;box-shadow:0 0 0 200vmax #241e1bf5;border-radius:12px}
+.single-home.layout-v10 .stage.room-zoom .room-zoom-toggle{z-index:30}
+body:has(.stage.room-zoom){overflow:hidden}
+@media(max-width:600px){.single-home.layout-v10 .shell{padding-inline:4px}.single-home.layout-v10 .content{padding:5px}.room-zoom-toggle{font-size:9px;padding:5px 6px;top:5px;right:5px}.single-home.layout-v10 .stage .hint-toggle{left:5px}.single-home.layout-v10 .detail-living .pet img{width:46px;height:46px}}
