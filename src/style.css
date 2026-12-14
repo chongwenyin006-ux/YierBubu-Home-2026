@@ -164,3 +164,19 @@ body:has(.stage.room-zoom){overflow:hidden}
 .living-room-title{flex:1;min-width:140px}.living-room-title b{display:block;font-size:15px;color:#765848}.living-room-title small{display:block;font-size:11px;color:#a28978;margin-top:3px}
 .living-room-buttons{display:flex;flex-wrap:wrap;gap:7px}.living-room-buttons button{padding:8px 13px;background:#f1e7da;border:1px solid #e3d1bf;border-radius:11px;font-size:12px;color:#795a48;white-space:nowrap}.living-room-buttons button[aria-pressed=true]{background:#ead6c4;border-color:#cba98c}
 @media(max-width:600px){.living-room-controls{padding:8px;gap:7px}.living-room-buttons button{padding:6px 8px;font-size:11px}.single-home.layout-v10 .detail-living .pet img{width:clamp(50px,14cqw,88px);height:clamp(50px,14cqw,88px)}.single-home.layout-v10 .detail-living .pet.mine.pose-together img{width:clamp(75px,23cqw,145px);height:clamp(75px,23cqw,145px)}}
+
+/* V1.2 source-linked original world reference */
+.original-room-art{position:absolute;inset:0;z-index:-1;pointer-events:none;background:#e5d4c3}
+.original-room-art>img{width:100%;height:100%;object-fit:fill;display:block}
+.original-light{position:absolute;inset:0;transition:background .25s;pointer-events:none}
+.original-light.lights-night{background:#2b294826}.original-light.lights-off{background:#171b36a0}
+.original-tv-on{position:absolute;left:17%;top:39%;width:16%;height:18%;background:radial-gradient(ellipse,#bcdfff44,transparent 70%);pointer-events:none}
+.single-home.layout-v10 .original-living .pet img{width:clamp(65px,15cqw,250px);height:clamp(65px,15cqw,250px)}
+.original-world-map{width:min(1160px,96vw);max-width:1160px;max-height:94vh;overflow:auto}
+.original-map-picture{position:relative;isolation:isolate;border-radius:14px;overflow:hidden;background:#c6b7a4}
+.original-map-picture img{width:100%;height:auto;display:block}
+.original-map-picture button{position:absolute;transform:translate(-50%,-50%);z-index:2;font-size:clamp(9px,1.1vw,14px);font-weight:700;padding:5px 9px;border:1px solid #fff5e6;background:#fff4e3ed;border-radius:10px;box-shadow:0 3px 8px #32231733;white-space:nowrap;color:#765041}
+.original-map-picture button.current{background:#f5c2bb;outline:2px solid white}
+.original-map-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:12px}
+.original-map-footer a{color:#92695b}
+@media(max-width:600px){.single-home.layout-v10 .original-living .pet img{width:clamp(50px,15cqw,94px);height:clamp(50px,15cqw,94px)}.original-map-picture button{padding:2px 4px;font-size:9px}}
