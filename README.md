@@ -16,3 +16,6 @@ V0.9: 25-space floor plan with three zones, adjacent-room navigation and specifi
 
 ## V0.9.2
 Adds an illustrated shutter overlay, per-vehicle headlight glow, animated departures and returns, timed wash/repair effects and compact vehicle controls. Original GIF and transparent parked assets are unchanged; previously imported V0.9.1 asset packs remain compatible. Car door panels are not animated separately. The standalone preview passed Chromium interaction checks; the full StackBlitz app has not been browser-tested.
+
+## V0.9.3
+New drawn SVG environments for workshop, wash and front courtyard; connected vehicle destinations including garden; persistent car locations and trip count, empty parking bays, boarding state and original-animation collection display. Existing V0.9.1 asset pack is unchanged. Boarding is a local visibility/state effect, not a custom entry animation; photo mode is a framed display for screenshots. Source integration checked; full browser runtime not verified.
