@@ -19,3 +19,6 @@ Adds an illustrated shutter overlay, per-vehicle headlight glow, animated depart
 
 ## V0.9.3
 New drawn SVG environments for workshop, wash and front courtyard; connected vehicle destinations including garden; persistent car locations and trip count, empty parking bays, boarding state and original-animation collection display. Existing V0.9.1 asset pack is unchanged. Boarding is a local visibility/state effect, not a custom entry animation; photo mode is a framed display for screenshots. Source integration checked; full browser runtime not verified.
+
+## V0.9.4 — Manual ignition
+All parked vehicle animations default to a static PNG frame decoded from the existing GIF or WebP. Start Engine activates the selected vehicle, Stop Engine returns it to still imagery, and driving requires ignition. Selecting a different vehicle, entering another room or starting service resets ignition. Arrival animation completes the initiated journey before stopping. Vehicle selection thumbnails and photo display are static. Original assets and local import format are unchanged. Source integration verified; full browser runtime not tested.
