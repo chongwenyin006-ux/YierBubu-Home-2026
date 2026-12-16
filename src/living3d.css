@@ -1,0 +1,14 @@
+/* Dedicated scene: no existing room or garage selectors. */
+body:has(.l3-shell){margin:0;background:#e8e0d1;overflow:hidden}
+.l3-shell{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#eee8db;color:#504638;font:14px/1.4 system-ui,sans-serif;padding:8px;gap:8px;box-sizing:border-box}
+.l3-header,.l3-dock{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:13px;background:#fbf8ef;border:1px solid #d7ccba;flex-wrap:wrap}
+.l3-header>div{flex:1;min-width:150px}.l3-header strong{font-size:16px}.l3-header small{color:#8b8274}
+.l3-header a,.l3-shell button{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 13px;border:1px solid #cfc3ae;border-radius:9px;background:#f1eadc;color:#514b3c;text-decoration:none;font:inherit;cursor:pointer;box-shadow:none}
+.l3-shell button:hover,.l3-header a:hover{background:#dce3d1}.l3-shell button:focus-visible,.l3-header a:focus-visible{outline:2px solid #7e9568;outline-offset:2px}
+.l3-stage{position:relative;overflow:hidden;min-height:0;border-radius:14px;background:#d6ddd8;isolation:isolate;outline:none}
+.l3-stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.l3-actors{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.l3-actor{position:absolute;transform:translate(-50%,-96%);object-fit:contain;filter:drop-shadow(0 5px 3px #493c2e38);pointer-events:none}
+.l3-tip{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;max-width:95%;white-space:nowrap;background:#fff9e9e8;color:#504638;z-index:300;pointer-events:none;font-size:12px}
+.l3-dock{justify-content:center}.l3-dock button{min-width:65px}
+@media(max-width:650px){.l3-shell{padding:4px;gap:4px}.l3-header,.l3-dock{padding:6px;gap:5px}.l3-header small{display:none}.l3-shell button,.l3-header a{font-size:12px;min-height:30px;padding:4px 8px}.l3-dock button{min-width:0}.l3-tip{font-size:10px}}
